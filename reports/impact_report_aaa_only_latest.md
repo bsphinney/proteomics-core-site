@@ -1,6 +1,6 @@
 # UC Davis Proteomics Core Facility — Amino Acid Analysis Impact Report
 
-*Auto-generated on 2026-09-01*
+*Auto-generated on 2026-10-01*
 
 **Source code & data:** [https://github.com/bsphinney/proteomics-core-site](https://github.com/bsphinney/proteomics-core-site)
 
@@ -14,18 +14,18 @@
 
 | Source | Grants | Total Funding | Active | Active Funding |
 |--------|--------|---------------|--------|----------------|
-| NIH | 46 | $26,628,668 | 4 | $1,619,495 |
+| NIH | 47 | $26,921,682 | 6 | $2,271,647 |
 | NSF | 73 | $33,417,352 | 9 | $6,772,747 |
 
 ### Instrument Grant Scholarly Impact
 
-- **70** publications linked to core instrument grants
-- **2,330** total citations (via NIH iCite)
+- **73** publications linked to core instrument grants
+- **2,357** total citations (via NIH iCite)
 
 ### Publications
 
 - **168** publications by core personnel found in PubMed
-- **310** unique grant numbers extracted from publication acknowledgments
+- **311** unique grant numbers extracted from publication acknowledgments
 
 ---
 
@@ -45,8 +45,8 @@
 | Decade | Grants | Funding |
 |--------|--------|---------|
 | 2000s | 11 | $6,203,456 |
-| 2010s | 17 | $13,193,186 |
-| 2020s | 18 | $7,232,026 |
+| 2010s | 16 | $13,058,105 |
+| 2020s | 20 | $7,660,121 |
 
 ### NIH Institutes Represented
 
@@ -57,10 +57,10 @@
 | NIDDK | 2 | $2,598,331 |
 | NCRR | 5 | $2,361,455 |
 | NIGMS | 7 | $2,166,135 |
+| NIA | 3 | $2,052,467 |
 | NINDS | 6 | $1,877,257 |
-| NIA | 2 | $1,768,603 |
 | NHLBI | 3 | $1,129,330 |
-| NCI | 4 | $1,107,985 |
+| NCI | 4 | $1,117,135 |
 | NIAID | 2 | $645,483 |
 | NIMHD | 1 | $377,798 |
 | NIAMS | 1 | $277,009 |
@@ -74,7 +74,9 @@
 | T32GM144303 | Donald Bers | Training Program in Pharmacology | $479,169 |
 | R21AI194167 | Bennett Penn | Identifying the Determinants of Persister Cell Sur | $404,108 |
 | R35GM161914 | Nitzan Shabek | Decoding the Mechanisms and Regulatory Networks of | $390,881 |
+| R37CA249108 | Chengfei Liu | Dissecting the Role of Proteostasis in Anti-Androg | $368,288 |
 | U54NS127758 | HEIKE WULFF | Core A: Analytical and Medicinal Chemistry Core | $345,337 |
+| P30AG072972 | LEE-WAY JIN | Biomarker Core | $283,864 |
 
 ### All NIH Grants
 
@@ -101,13 +103,14 @@
 | R35GM119574 | Hsin-Yi Ho | Deciphering Wnt-Ror signaling in cytoske | NIGMS | $392,500 | No |
 | R35GM161914 | Nitzan Shabek | Decoding the Mechanisms and Regulatory N | NIGMS | $390,881 | Yes |
 | P60MD000222 | Kenneth Beckman | Core--Genomics/Proteomics Shared Resourc | NIMHD | $377,798 | No |
+| R37CA249108 | Chengfei Liu | Dissecting the Role of Proteostasis in A | NCI | $368,288 | Yes |
 | R01CA251253 | Chengfei Liu | Modulating HSP70/STUB1 machinery in ther | NCI | $362,398 | No |
-| R37CA249108 | Chengfei Liu | Dissecting the Role of Proteostasis in A | NCI | $359,138 | No |
 | T32ES007059 | Laura Van Winkle | Advanced Training in Environmental Healt | NIEHS | $346,715 | No |
 | U54NS127758 | HEIKE WULFF | Core A: Analytical and Medicinal Chemist | NINDS | $345,337 | Yes |
 | R01NS109176 | Sergi Simo | Regulation of hippocampal morphogenesis  | NINDS | $343,438 | No |
 | P30AG010129 | Charles DeCarli | UC Davis Alzheimer's Disease Core Center | NIA | $334,490 | No |
 | P30GM092328 | Peter Cala | Recruitment into the UC Davis School of  | NIGMS | $329,500 | No |
+| P30AG072972 | LEE-WAY JIN | Biomarker Core | NIA | $283,864 | Yes |
 | R01GM102225 | JOANNA CHIU | The role of DBT and NEMO-dependent phosp | NIGMS | $278,888 | No |
 | P01AR052354 | ISSAC PESSAH | Mechanisms of dysregulating MH RyR1s and | NIAMS | $277,009 | No |
 | R01GM049077 | CARLITO LEBRILLA | The development of methods to determine  | NIGMS | $272,543 | No |
@@ -136,41 +139,41 @@ with citation metrics from NIH iCite:
 
 | Metric | Value |
 |--------|-------|
-| Total publications | **70** |
-| Total citations | **2,330** |
+| Total publications | **73** |
+| Total citations | **2,357** |
 
 ### Publications per Instrument Grant
 
 | Grant | Publications |
 |-------|-------------|
 | S10OD021801 | 46 |
-| S10OD026918 | 33 |
+| S10OD026918 | 36 |
 | S10RR023642 | 0 |
 
 ### Most-Cited Publications
 
 | Citations | Title | Year | Grants |
 |-----------|-------|------|--------|
-| 343 |  |  | S10OD021801 |
+| 355 |  |  | S10OD021801 |
 | 244 |  |  | S10OD021801 |
-| 207 |  |  | S10OD021801 |
-| 163 |  |  | S10OD021801 |
+| 210 |  |  | S10OD021801 |
+| 164 |  |  | S10OD021801 |
 | 156 |  |  | S10OD021801 |
-| 126 |  |  | S10OD021801 |
+| 127 |  |  | S10OD021801 |
 | 86 |  |  | S10OD026918, S10OD021801 |
-| 80 |  |  | S10OD021801 |
+| 84 |  |  | S10OD021801 |
 | 70 |  |  | S10OD021801 |
 | 65 |  |  | S10OD021801 |
 | 60 |  |  | S10OD026918, S10OD021801 |
 | 48 |  |  | S10OD021801 |
 | 48 |  |  | S10OD021801 |
-| 43 |  |  | S10OD026918 |
+| 44 |  |  | S10OD026918 |
 | 42 |  |  | S10OD021801 |
 | 35 |  |  | S10OD021801 |
 | 35 |  |  | S10OD021801 |
 | 32 |  |  | S10OD021801 |
 | 31 |  |  | S10OD021801 |
-| 28 |  |  | S10OD026918, S10OD021801 |
+| 29 |  |  | S10OD026918, S10OD021801 |
 
 ---
 
@@ -293,14 +296,17 @@ with citation metrics from NIH iCite:
 
 | Grant ID | Agency | # Papers |
 |----------|--------|----------|
-| S10OD021801 | NIH shared instrumentation | 19 |
-| S10 OD026918 | NIH HHS | 12 |
+| S10OD021801 | NIH shared instrumentation | 17 |
+| S10 OD026918 | NIH HHS | 13 |
 | P42 ES004699 | NIEHS NIH HHS | 7 |
 | UL1 TR001860 | NCATS NIH HHS | 6 |
 | UL1 TR000002 | NCATS NIH HHS | 5 |
 | R01 HL085727 | NHLBI NIH HHS | 3 |
+| RF1 AG068581 | NIA NIH HHS | 3 |
 | R01 AG077771 | NIA NIH HHS | 3 |
+| RF1 AG076122 | NIA NIH HHS | 3 |
 | R21 AG085314 | NIA NIH HHS | 3 |
+| P30 AG062677 | NIA NIH HHS | 3 |
 | FC001999 | Cancer Research UK | 3 |
 | U24 DK097154 | NIDDK NIH HHS | 3 |
 | 2P42 ES04699 | NIEHS NIH HHS | 3 |
@@ -317,17 +323,16 @@ with citation metrics from NIH iCite:
 | T32 OD011147 | NIH HHS | 2 |
 | P20GM134973 | NIH HHS | 2 |
 | R01 AI185127 | NIAID NIH HHS | 2 |
-| RF1 AG068581 | NIA NIH HHS | 2 |
 | R01 AG068581 | NIA NIH HHS | 2 |
 | R01 AG076122 | NIA NIH HHS | 2 |
-| RF1 AG076122 | NIA NIH HHS | 2 |
 | F30EY033642 | HHS | NIH (NIH) | 2 |
 | R01EY009339 | HHS | NIH (NIH) | 2 |
 | U01 EY034594 | NEI NIH HHS | 2 |
 | R01EY036086 | HHS | NIH (NIH) | 2 |
 | T32 GM008620 | NIGMS NIH HHS | 2 |
 | R01 EY028884 | NEI NIH HHS | 2 |
-| P30AG062677 | NIH HHS | 2 |
+| U54NS100693 | NIH HHS | 2 |
+| R01 AG062348 | NIA NIH HHS | 2 |
 | R01AI111935 | National Institute of Allergy  | 2 |
 | R37 AI042999 | NIAID NIH HHS | 2 |
 | P20GM121176 | NIGMS NIH HHS | 2 |
@@ -341,8 +346,6 @@ with citation metrics from NIH iCite:
 | P30 EY010572 | NEI NIH HHS | 2 |
 | R01 AI157488 | NIAID NIH HHS | 2 |
 | R01 AI104739 | NIAID NIH HHS | 2 |
-| K23 MH118999 | NIMH NIH HHS | 2 |
-| F30 CA250249 | NCI NIH HHS | 2 |
 
 ---
 

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-09-01",
+  "generated": "2026-10-01",
   "nih": {
-    "total_grants": 46,
-    "total_funding": 26628668,
-    "unique_pis": 35,
+    "total_grants": 47,
+    "total_funding": 26921682,
+    "unique_pis": 36,
     "institutes_count": 14,
-    "active_grants_count": 4,
-    "active_funding": 1619495
+    "active_grants_count": 6,
+    "active_funding": 2271647
   },
   "nsf": {
     "total_awards": 73,
@@ -14,11 +14,11 @@
   },
   "publications": {
     "total": 168,
-    "grants_extracted": 310
+    "grants_extracted": 311
   },
   "instrument_grant_publications": {
-    "total": 70,
-    "total_citations": 2330
+    "total": 73,
+    "total_citations": 2357
   },
   "revenue": {
     "total": 0,
