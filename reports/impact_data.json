@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-01",
+  "generated": "2026-11-01",
   "nih": {
     "total_grants": 47,
     "total_funding": 26921682,
@@ -13,12 +13,12 @@
     "total_funding": 33417352
   },
   "publications": {
-    "total": 168,
-    "grants_extracted": 311
+    "total": 169,
+    "grants_extracted": 312
   },
   "instrument_grant_publications": {
-    "total": 73,
-    "total_citations": 2357
+    "total": 74,
+    "total_citations": 2398
   },
   "revenue": {
     "total": 0,

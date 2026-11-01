@@ -1,6 +1,6 @@
 # UC Davis Proteomics Core Facility — Mass Spectrometry Impact Report
 
-*Auto-generated on 2026-10-01*
+*Auto-generated on 2026-11-01*
 
 **Source code & data:** [https://github.com/bsphinney/proteomics-core-site](https://github.com/bsphinney/proteomics-core-site)
 
@@ -19,13 +19,13 @@
 
 ### Instrument Grant Scholarly Impact
 
-- **73** publications linked to core instrument grants
-- **2,357** total citations (via NIH iCite)
+- **74** publications linked to core instrument grants
+- **2,398** total citations (via NIH iCite)
 
 ### Publications
 
-- **168** publications by core personnel found in PubMed
-- **311** unique grant numbers extracted from publication acknowledgments
+- **169** publications by core personnel found in PubMed
+- **312** unique grant numbers extracted from publication acknowledgments
 
 ---
 
@@ -45,8 +45,8 @@
 | Decade | Grants | Funding |
 |--------|--------|---------|
 | 2000s | 11 | $6,203,456 |
-| 2010s | 16 | $13,058,105 |
-| 2020s | 20 | $7,660,121 |
+| 2010s | 17 | $13,401,543 |
+| 2020s | 19 | $7,316,683 |
 
 ### NIH Institutes Represented
 
@@ -139,33 +139,33 @@ with citation metrics from NIH iCite:
 
 | Metric | Value |
 |--------|-------|
-| Total publications | **73** |
-| Total citations | **2,357** |
+| Total publications | **74** |
+| Total citations | **2,398** |
 
 ### Publications per Instrument Grant
 
 | Grant | Publications |
 |-------|-------------|
 | S10OD021801 | 46 |
-| S10OD026918 | 36 |
+| S10OD026918 | 37 |
 | S10RR023642 | 0 |
 
 ### Most-Cited Publications
 
 | Citations | Title | Year | Grants |
 |-----------|-------|------|--------|
-| 355 |  |  | S10OD021801 |
-| 244 |  |  | S10OD021801 |
-| 210 |  |  | S10OD021801 |
-| 164 |  |  | S10OD021801 |
-| 156 |  |  | S10OD021801 |
-| 127 |  |  | S10OD021801 |
-| 86 |  |  | S10OD026918, S10OD021801 |
-| 84 |  |  | S10OD021801 |
-| 70 |  |  | S10OD021801 |
+| 365 |  |  | S10OD021801 |
+| 246 |  |  | S10OD021801 |
+| 214 |  |  | S10OD021801 |
+| 166 |  |  | S10OD021801 |
+| 157 |  |  | S10OD021801 |
+| 129 |  |  | S10OD021801 |
+| 87 |  |  | S10OD026918, S10OD021801 |
+| 86 |  |  | S10OD021801 |
+| 71 |  |  | S10OD021801 |
 | 65 |  |  | S10OD021801 |
-| 60 |  |  | S10OD026918, S10OD021801 |
-| 48 |  |  | S10OD021801 |
+| 63 |  |  | S10OD026918, S10OD021801 |
+| 49 |  |  | S10OD021801 |
 | 48 |  |  | S10OD021801 |
 | 44 |  |  | S10OD026918 |
 | 42 |  |  | S10OD021801 |
@@ -173,7 +173,7 @@ with citation metrics from NIH iCite:
 | 35 |  |  | S10OD021801 |
 | 32 |  |  | S10OD021801 |
 | 31 |  |  | S10OD021801 |
-| 29 |  |  | S10OD026918, S10OD021801 |
+| 30 |  |  | S10OD026918, S10OD021801 |
 
 ---
 
@@ -194,7 +194,7 @@ with citation metrics from NIH iCite:
 | 1354434 | Savithramma Dinesh-K | Dissection of subcellular sites of NLR f | $763,962 | Cross-BIO Activities | No |
 | 1355098 | Dietmar Kültz | Mechanisms of osmosensing and osmotic st | $705,089 | Physiol Mechs & Biom | No |
 | 1557995 | Ioannis Stergiopoulo | Prevalence and Functional Significance o | $700,000 | Plant-Biotic Interac | No |
-| 2131432 | Rebecca Lybrand | CAREER: From Desert to Coastal Rainfores | $694,206 | Geobiology & Low-Tem | Yes |
+| 2131432 | Rebecca Lybrand | CAREER: From Desert to Coastal Rainfores | $694,206 | LET-Life & Enviro Th | Yes |
 | 1954929 | Pamela Ronald | Sulfated peptides serve as molecular mim | $675,000 | Plant-Biotic Interac | No |
 | 9982166 | Carlito Lebrilla | The Development and Analytical Applicati | $634,000 | ANALYTICAL SEPARATIO | No |
 | 1049780 | Dietmar Kültz | Osmosensory Signal Transduction in Euryh | $626,363 | Physiol Mechs & Biom | No |
@@ -203,7 +203,7 @@ with citation metrics from NIH iCite:
 | 2400351 | Annaliese Franz | Enantioenriched Silanols as a Platform f | $575,000 | Chemical Catalysis | Yes |
 | 1900300 | Annaliese Franz | Enantioenriched Silanol and Siloxy Compo | $564,962 | OFFICE OF MULTIDISCI | No |
 | 1639077 | Sujoy Mukhopadhyay | Acquisition of a high-resolution multico | $551,270 | Instrumentation & Fa | No |
-| 2145613 | Heather Bischel | CAREER: PFAS-BioAction: Innovative treat | $529,992 | EnvE-Environmental E | Yes |
+| 2145613 | Heather Bischel | CAREER: PFAS-BioAction: Innovative treat | $529,992 | Unallocated Program  | Yes |
 | 0542755 | Dietmar Kültz | Osmosensory signal transduction in gill  | $520,742 | FUNCTIONAL & REGULAT | No |
 | 0313888 | Mark Kurth | Reactive Polymers:  Applications in Orga | $516,700 | METHODOLOGY | No |
 | 1557496 | Anne Todgham | Collaborative Research: Uncovering the R | $474,973 | Integrtv Ecological  | No |
@@ -263,7 +263,7 @@ with citation metrics from NIH iCite:
 
 | Year | Count |
 |------|-------|
-| 2026 | 9 |
+| 2026 | 10 |
 | 2025 | 15 |
 | 2024 | 13 |
 | 2023 | 10 |
@@ -337,9 +337,9 @@ with citation metrics from NIH iCite:
 | R37 AI042999 | NIAID NIH HHS | 2 |
 | P20GM121176 | NIGMS NIH HHS | 2 |
 | P30 CA093373 | NCI NIH HHS | 2 |
-| R21 CA277171 | NCI NIH HHS | 2 |
-| R37CA249108 | U.S. Department of Health &amp | 2 |
+| R21CA277171 | U.S. Department of Health &amp | 2 |
 | R01CA251253 | U.S. Department of Health &amp | 2 |
+| R37 CA249108 | NCI NIH HHS | 2 |
 | S10 OD023528 | NIH HHS | 2 |
 | T32 HL086350 | NHLBI NIH HHS | 2 |
 | R01 HD096083 | NICHD NIH HHS | 2 |
