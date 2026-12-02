@@ -1,6 +1,6 @@
 # UC Davis Proteomics Core Facility — Mass Spectrometry Impact Report
 
-*Auto-generated on 2026-11-01*
+*Auto-generated on 2026-12-02*
 
 **Source code & data:** [https://github.com/bsphinney/proteomics-core-site](https://github.com/bsphinney/proteomics-core-site)
 
@@ -20,12 +20,12 @@
 ### Instrument Grant Scholarly Impact
 
 - **74** publications linked to core instrument grants
-- **2,398** total citations (via NIH iCite)
+- **2,431** total citations (via NIH iCite)
 
 ### Publications
 
 - **169** publications by core personnel found in PubMed
-- **312** unique grant numbers extracted from publication acknowledgments
+- **321** unique grant numbers extracted from publication acknowledgments
 
 ---
 
@@ -45,8 +45,8 @@
 | Decade | Grants | Funding |
 |--------|--------|---------|
 | 2000s | 11 | $6,203,456 |
-| 2010s | 17 | $13,401,543 |
-| 2020s | 19 | $7,316,683 |
+| 2010s | 17 | $13,193,186 |
+| 2020s | 19 | $7,525,040 |
 
 ### NIH Institutes Represented
 
@@ -140,7 +140,7 @@ with citation metrics from NIH iCite:
 | Metric | Value |
 |--------|-------|
 | Total publications | **74** |
-| Total citations | **2,398** |
+| Total citations | **2,431** |
 
 ### Publications per Instrument Grant
 
@@ -154,26 +154,26 @@ with citation metrics from NIH iCite:
 
 | Citations | Title | Year | Grants |
 |-----------|-------|------|--------|
-| 365 |  |  | S10OD021801 |
-| 246 |  |  | S10OD021801 |
-| 214 |  |  | S10OD021801 |
-| 166 |  |  | S10OD021801 |
+| 372 |  |  | S10OD021801 |
+| 248 |  |  | S10OD021801 |
+| 216 |  |  | S10OD021801 |
+| 170 |  |  | S10OD021801 |
 | 157 |  |  | S10OD021801 |
-| 129 |  |  | S10OD021801 |
+| 133 |  |  | S10OD021801 |
 | 87 |  |  | S10OD026918, S10OD021801 |
-| 86 |  |  | S10OD021801 |
-| 71 |  |  | S10OD021801 |
-| 65 |  |  | S10OD021801 |
+| 85 |  |  | S10OD021801 |
+| 74 |  |  | S10OD021801 |
+| 66 |  |  | S10OD021801 |
 | 63 |  |  | S10OD026918, S10OD021801 |
 | 49 |  |  | S10OD021801 |
-| 48 |  |  | S10OD021801 |
-| 44 |  |  | S10OD026918 |
+| 49 |  |  | S10OD021801 |
+| 45 |  |  | S10OD026918 |
 | 42 |  |  | S10OD021801 |
-| 35 |  |  | S10OD021801 |
+| 36 |  |  | S10OD021801 |
 | 35 |  |  | S10OD021801 |
 | 32 |  |  | S10OD021801 |
 | 31 |  |  | S10OD021801 |
-| 30 |  |  | S10OD026918, S10OD021801 |
+| 29 |  |  | S10OD026918, S10OD021801 |
 
 ---
 
@@ -202,8 +202,8 @@ with citation metrics from NIH iCite:
 | 1153491 | Oliver Fiehn | Collaborative Research: Metabolite repai | $587,385 | Systems and Syntheti | No |
 | 2400351 | Annaliese Franz | Enantioenriched Silanols as a Platform f | $575,000 | Chemical Catalysis | Yes |
 | 1900300 | Annaliese Franz | Enantioenriched Silanol and Siloxy Compo | $564,962 | OFFICE OF MULTIDISCI | No |
-| 1639077 | Sujoy Mukhopadhyay | Acquisition of a high-resolution multico | $551,270 | Instrumentation & Fa | No |
-| 2145613 | Heather Bischel | CAREER: PFAS-BioAction: Innovative treat | $529,992 | Unallocated Program  | Yes |
+| 1639077 | Sujoy Mukhopadhyay | Acquisition of a high-resolution multico | $551,270 | EAR Research Support | No |
+| 2145613 | Heather Bischel | CAREER: PFAS-BioAction: Innovative treat | $529,992 | EnvE-Environmental E | Yes |
 | 0542755 | Dietmar Kültz | Osmosensory signal transduction in gill  | $520,742 | FUNCTIONAL & REGULAT | No |
 | 0313888 | Mark Kurth | Reactive Polymers:  Applications in Orga | $516,700 | METHODOLOGY | No |
 | 1557496 | Anne Todgham | Collaborative Research: Uncovering the R | $474,973 | Integrtv Ecological  | No |
@@ -233,13 +233,13 @@ with citation metrics from NIH iCite:
 | 1825022 | Glendon Parker | EAGER: Collaborative Research: Proteomic | $240,000 | Biological Anthropol | No |
 | 9310092 | Carlito Lebrilla | Probe of Protonation Sites in Peptides a | $217,000 | ANALYTICAL SEPARATIO | No |
 | 0244569 | Dietmar Kültz | Role of Protein Phosphorylation for Osmo | $216,447 | SIGNAL TRANSDCTN/CEL | No |
-| 0348970 | Isabel Montañez | Acquisition of an Isotope Ratio Mass Spe | $208,223 | Instrumentation & Fa | No |
+| 0348970 | Isabel Montañez | Acquisition of an Isotope Ratio Mass Spe | $208,223 | EAR Research Support | No |
 | 2054094 | Sujoy Mukhopadhyay | Collaborative Research: A plan to determ | $201,245 | Petrology and Geoche | No |
 | 1243959 | Bo Liu | Microtubule Organization in Plant Cytoki | $200,000 | Cellular Dynamics an | No |
 | 9811453 | Charles Lesher | Offset Drilling on the Southeast Greenla | $200,000 | OCEAN DRILLING PROGR | No |
 | 2021256 | Jelmer Eerkens | Stable Isotope Insights into Shellfish C | $198,410 | Archaeology | No |
-| 8816522 | Robert Criss | Acquisition of a Stable Isotope Mass Spe | $192,465 | Instrumentation & Fa | No |
-| 9302364 | Howard Spero | Acquisition of Stable Isotope Mass Spect | $160,000 | Instrumentation & Fa | No |
+| 8816522 | Robert Criss | Acquisition of a Stable Isotope Mass Spe | $192,465 | EAR Research Support | No |
+| 9302364 | Howard Spero | Acquisition of Stable Isotope Mass Spect | $160,000 | EAR Research Support | No |
 | 1342603 | Joanna Chiu | EAGER: Profiling Dynamic Changes in Anim | $149,995 | Systems and Syntheti | No |
 | 0620001 | Diane Beckles | RIG: Gene-To-Metabolite Networks Regulat | $149,883 | Molecular Biophysics | No |
 | 0352076 | Gary Glish | Reactions in an Ion Trap to Improve On-l | $121,047 | Atmospheric Chemistr | No |
@@ -299,7 +299,7 @@ with citation metrics from NIH iCite:
 | S10OD021801 | NIH shared instrumentation | 17 |
 | S10 OD026918 | NIH HHS | 13 |
 | P42 ES004699 | NIEHS NIH HHS | 7 |
-| UL1 TR001860 | NCATS NIH HHS | 6 |
+| UL1 TR001860 | NCATS NIH HHS | 7 |
 | UL1 TR000002 | NCATS NIH HHS | 5 |
 | R01 HL085727 | NHLBI NIH HHS | 3 |
 | RF1 AG068581 | NIA NIH HHS | 3 |
@@ -307,7 +307,7 @@ with citation metrics from NIH iCite:
 | RF1 AG076122 | NIA NIH HHS | 3 |
 | R21 AG085314 | NIA NIH HHS | 3 |
 | P30 AG062677 | NIA NIH HHS | 3 |
-| FC001999 | Cancer Research UK | 3 |
+| FC001999 | Medical Research Council | 3 |
 | U24 DK097154 | NIDDK NIH HHS | 3 |
 | 2P42 ES04699 | NIEHS NIH HHS | 3 |
 | BBS/E/G/00003015 | Biotechnology and Biological S | 3 |
@@ -318,11 +318,14 @@ with citation metrics from NIH iCite:
 | R01 HL161071 | NHLBI NIH HHS | 2 |
 | R21 GM146142 | NIGMS NIH HHS | 2 |
 | R33 GM146142 | NIGMS NIH HHS | 2 |
+| R01 HL155907 | NHLBI NIH HHS | 2 |
 | F31 HL168956 | NHLBI NIH HHS | 2 |
-| R01HL155907 | NIH HHS | 2 |
+| I01 BX000576 | BLRD VA | 2 |
+| R01 AI144149 | NIAID NIH HHS | 2 |
 | T32 OD011147 | NIH HHS | 2 |
 | P20GM134973 | NIH HHS | 2 |
 | R01 AI185127 | NIAID NIH HHS | 2 |
+| T32 GM099608 | NIGMS NIH HHS | 2 |
 | R01 AG068581 | NIA NIH HHS | 2 |
 | R01 AG076122 | NIA NIH HHS | 2 |
 | F30EY033642 | HHS | NIH (NIH) | 2 |
@@ -343,9 +346,6 @@ with citation metrics from NIH iCite:
 | S10 OD023528 | NIH HHS | 2 |
 | T32 HL086350 | NHLBI NIH HHS | 2 |
 | R01 HD096083 | NICHD NIH HHS | 2 |
-| P30 EY010572 | NEI NIH HHS | 2 |
-| R01 AI157488 | NIAID NIH HHS | 2 |
-| R01 AI104739 | NIAID NIH HHS | 2 |
 
 ---
 
